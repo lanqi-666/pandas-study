@@ -21,3 +21,6 @@ print(df)
 
 a = pd.Series([1,2,3])
 print(a)
+
+b = 1
+print(b)
